@@ -1,2 +1,15 @@
 # zerofram
 Pi Zero 2 W FRAM Board
+
+- There are no footprints on the board. You will need to get them yourself.
+- This has not been printed, tested, or verified.
+
+## BOM
+
+| Reference|Value|Datasheet|Footprint|Qty|DNP|
+|--|--|--|--|--|--|
+| J1|GPIO||Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical|1|
+| R1*R6|10k Ohm||Resistor_SMD:R_0805_2012Metric|6|
+| SW1,SW2|SW_Nidec_CAS-120A1|[CAS-120A1](https://www.nidec-components.com/e/catalog/switch/cas.pdf)| Button_Switch_SMD:Nidec_Copal_CAS-120A|2|
+| U1,U2|CY15B104Q-SXI|[CY15B104Q-SXI](https://www.infineon.com/assets/row/public/documents/10/49/infineon-cy15b104q-4-mbit-512-k-8-serial-spi-f-ram-datasheet-en.pdf?utm_source=cypress&utm_medium=referral&utm_campaign=202110_globe_en_all_integration-files)|Library:CY15B104QCY15B104Q-SXI|2|
+| U3|FM24C64B|[FM24C64B](http://www.cypress.com/file/41651/download)|Package_SO:SOIC-8_3.9x4.9mm_P1.27mm|1|

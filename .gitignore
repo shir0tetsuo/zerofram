@@ -1,0 +1,7 @@
+# Lock Files
+*.lck
+Library.pretty
+footprints.*
+*-lib-table
+*-lib-table.bak
+.history/
