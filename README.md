@@ -19,4 +19,6 @@ Pi Zero 2 W FRAM Board (4-layer)
 
 ## (Rev D)
 
+<img width="1617" height="762" alt="image" src="https://github.com/user-attachments/assets/69b9470a-3242-4fbc-9935-b9b51b50aac2" />
+
 <img width="1176" height="626" alt="image" src="https://github.com/user-attachments/assets/0f60f11d-93e6-4e61-a6d9-1e37b56581e8" />
