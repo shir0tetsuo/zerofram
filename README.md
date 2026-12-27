@@ -4,7 +4,7 @@ Pi Zero 2 W FRAM Board (4-layer)
 - There are no footprints on the board. You will need to get them yourself.
 - This has not been printed, tested, or verified.
 
-## BOM
+## BOM (Rev C)
 
 | Reference|Value|Datasheet|Footprint|Qty|DNP|
 |--|--|--|--|--|--|
@@ -16,3 +16,7 @@ Pi Zero 2 W FRAM Board (4-layer)
 
 <img width="763" height="885" alt="image" src="https://github.com/user-attachments/assets/f7221a9b-acb6-4687-94ef-d000b77b4188" />
 <img width="1176" height="626" alt="image" src="https://github.com/user-attachments/assets/e33f2ea0-881c-4434-82cf-7d5cdd662d81" />
+
+## (Rev D)
+
+<img width="1176" height="626" alt="image" src="https://github.com/user-attachments/assets/0f60f11d-93e6-4e61-a6d9-1e37b56581e8" />
