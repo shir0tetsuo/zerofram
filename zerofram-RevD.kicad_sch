@@ -3,9 +3,11 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55")
-	(paper "A4")
+	(paper "USLetter")
 	(title_block
-		(date "15 nov 2012")
+		(title "Pi FM24C64B*2 16Kb 4590-10")
+		(date "2026-12-27")
+		(rev "D")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_02x20_Odd_Even"
@@ -2285,17 +2287,6 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "Additional pin functions:\nhttps://pinout.xyz/"
-		(exclude_from_sim no)
-		(at 179.07 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f821f61c-6b6a-4864-ace3-a78a834a9305")
 	)
 	(junction
 		(at 193.04 102.87)

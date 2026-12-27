@@ -1,0 +1,4 @@
+Item #;*Designator;*Qty;Manufacturer;*Mfg Part #;Description / Value;*Package/Footprint;Type;Your Instructions / Notes
+1;J1;1;Adafruit Industries LLC;1528-1385-ND / 2223;Raspberry Pi GPIO Stacking 40-Pin Female Header;2x20 2.54mm PinSocket;THT;
+2;SW1,SW2,SW3;3;Nidec Copal;CAS-120A1;Slide Switch, 2-Position, SPDT;CAS-120A;SMD;
+3;U2,U3;2;Infineon (Cypress);448-FM24CL64B-GTR;64-Kbit Serial I2C F-RAM;SOIC-8 3.9x4.9mm P1.27mm;SMD;
